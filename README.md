@@ -25,6 +25,12 @@ Diamond Exch API is an independent API provider, not run by or affiliated with D
 
 Every tool is read-only. Nothing here can change an account.
 
+## Try it before you install
+
+[![Diamond Exch API MCP server](https://glama.ai/mcp/servers/fancy-diamond/diamondexchapi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/fancy-diamond/diamondexchapi-mcp)
+
+The [Glama listing](https://glama.ai/mcp/servers/fancy-diamond/diamondexchapi-mcp) shows every tool and the server's quality score. You can also call the hosted server from your browser with the [MCP Inspector](https://glama.ai/mcp/inspector): give it `https://mcp.diamondexchapi.live/mcp`.
+
 ## Two ways to connect
 
 ### 1. Hosted: nothing to install
