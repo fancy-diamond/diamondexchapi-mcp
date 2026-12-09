@@ -64,7 +64,7 @@ Run the server on your own machine with your key. The API accepts a key only fro
 Claude Code:
 
 ```
-claude mcp add diamondexchapi --env DIAMONDEXCHAPI_KEY=fg_test_… -- npx -y github:fancy-diamond/diamondexchapi-mcp
+claude mcp add diamondexchapi --env DIAMONDEXCHAPI_KEY=fg_test_… -- npx -y diamondexchapi-mcp
 ```
 
 Cursor, Claude Desktop and other clients that take a JSON config:
@@ -74,7 +74,7 @@ Cursor, Claude Desktop and other clients that take a JSON config:
   "mcpServers": {
     "diamondexchapi": {
       "command": "npx",
-      "args": ["-y", "github:fancy-diamond/diamondexchapi-mcp"],
+      "args": ["-y", "diamondexchapi-mcp"],
       "env": { "DIAMONDEXCHAPI_KEY": "fg_test_…" }
     }
   }
