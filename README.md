@@ -7,6 +7,7 @@ Diamond Exch API is an independent API provider, not run by or affiliated with D
 - Website: https://diamondexchapi.live
 - API reference: https://docs.diamondexchapi.live/
 - Code examples: https://github.com/fancy-diamond/diamondexchapi-api-examples
+- Official SDKs for Node.js and Python: `npm install diamondexchapi` / `pip install diamondexchapi` (https://github.com/fancy-diamond/diamondexchapi-sdk)
 
 ## What an agent can do with it
 
